@@ -1,0 +1,9 @@
+obj/
+build/
+build_exec/
+.mrs/
+.settings/
+*.launch
+
+*-backups/
+fp-info-cache
